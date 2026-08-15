@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 3: New-Hire Onboarding Simulation - Jaden Vasquez</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap project-page">
+
+<header class="site-header">
+  <h1>Jaden Vasquez</h1>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="project-1.html">Project 1</a>
+    <a href="project-2.html">Project 2</a>
+    <a href="project-3.html" class="active">Project 3</a>
+  </nav>
+</header>
+
+<h2 style="margin-top:0;">Project 3</h2>
+<p style="font-size:24px; font-weight:700; margin-bottom:24px;">New-Hire Onboarding Simulation</p>
+
+<h2>Goal</h2>
+<p>To simulate the hiring of a new employee and getting them set up and ready to start working.</p>
+
+<h2>What I Did</h2>
+<p>I created Alex Rivera's account directly inside the Sales OU to appropriately organize it from the moment it existed. I also added his account to the Sales-Team security group to provide him with the appropriate folder permissions. Finally, I set his account to require a password change at next login to allow him to log in with a temporary password and set his own.</p>
+
+<h2>Tools &amp; Skills</h2>
+<ul>
+  <li>Active Directory Domain Services (AD DS) - created and organized the new hire's account</li>
+  <li>PowerShell - used to create the account directly into the correct OU and add group membership</li>
+  <li>Active Directory Users and Computers (ADUC) - verified account placement and group membership</li>
+  <li>OU / security group structure - applied real onboarding logic: department placement plus permission-based group access</li>
+  <li>Account provisioning &amp; password policy - forced password change at first login, standard practice for handing off a new account securely</li>
+</ul>
+
+<h2>Proof</h2>
+<div class="screenshot-grid">
+  <figure>
+    <img src="images/ad-user-group-created.png" alt="Alex Rivera's account created inside the Sales OU">
+    <figcaption>Alex Rivera's account created inside the Sales OU</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ad-group-members.png" alt="Alex Rivera confirmed as a member of Sales-Team">
+    <figcaption>Confirmed membership in the Sales-Team group</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ad-password-reset.png" alt="Account set to require a password change at next login">
+    <figcaption>Forced password change set for first login</figcaption>
+  </figure>
+</div>
+
+<footer class="site-footer">
+  <a href="https://github.com/itsjaden2605" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+</div>
+</body>
+</html>

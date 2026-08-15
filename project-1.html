@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1: AD User Lifecycle Management - Jaden Vasquez</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap project-page">
+
+<header class="site-header">
+  <h1>Jaden Vasquez</h1>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="project-1.html" class="active">Project 1</a>
+    <a href="project-2.html">Project 2</a>
+    <a href="project-3.html">Project 3</a>
+  </nav>
+</header>
+
+<h2 style="margin-top:0;">Project 1</h2>
+<p style="font-size:24px; font-weight:700; margin-bottom:24px;">AD User Lifecycle Management</p>
+
+<h2>Goal</h2>
+<p>To prove that I can create, organize, modify, and delete Active Directory users and groups.</p>
+
+<h2>What I Did</h2>
+<p>I created a virtual machine in Microsoft Azure and remote-desktopped into the virtual machine from my Linux machine. I set up the virtual machine to act as a domain controller for our network. I created two Active Directory organizational units (OUs) to house users according to departments in the company, as well as one security group for users with similar permissions. I created a new user named Alex Rivera, added them to both the Sales OU and the Sales-Team security group, and forced a password change at their next login. Additionally, I created a second account (named tdelete) and deleted it from Active Directory after its creation.</p>
+
+<h2>Tools &amp; Skills</h2>
+<ul>
+  <li>Microsoft Azure - provisioned and managed the VM</li>
+  <li>Windows Server 2022 - the OS running the domain controller</li>
+  <li>Active Directory Domain Services (AD DS) - the core service for managing users/groups</li>
+  <li>PowerShell - used for installing the role, promoting to DC, and creating/modifying/deleting users and groups</li>
+  <li>Active Directory Users and Computers (ADUC) - the GUI tool used to verify changes</li>
+  <li>Remote Desktop (RDP) - used to connect to and manage the server remotely</li>
+</ul>
+
+<h2>Proof</h2>
+<div class="screenshot-grid">
+  <figure>
+    <img src="images/ad-ous-created.png" alt="Sales and IT organizational units created in Active Directory Users and Computers">
+    <figcaption>Sales and IT OUs created</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ad-user-group-created.png" alt="Alex Rivera and Sales-Team created in the Sales OU">
+    <figcaption>Alex Rivera and Sales-Team created in the Sales OU</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ad-group-members.png" alt="Alex Rivera confirmed as a member of Sales-Team">
+    <figcaption>Alex Rivera confirmed as a member of Sales-Team</figcaption>
+  </figure>
+</div>
+
+<footer class="site-footer">
+  <a href="https://github.com/itsjaden2605" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+</div>
+</body>
+</html>

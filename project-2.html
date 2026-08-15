@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 2: Password Reset Workflow - Jaden Vasquez</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap project-page">
+
+<header class="site-header">
+  <h1>Jaden Vasquez</h1>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="project-1.html">Project 1</a>
+    <a href="project-2.html" class="active">Project 2</a>
+    <a href="project-3.html">Project 3</a>
+  </nav>
+</header>
+
+<h2 style="margin-top:0;">Project 2</h2>
+<p style="font-size:24px; font-weight:700; margin-bottom:24px;">Password Reset Workflow</p>
+
+<h2>Goal</h2>
+<p>Prove that I can take a ticket from a customer with a problem and fully resolve that problem for them, from start to finish.</p>
+
+<h2>What I Did</h2>
+<p>I installed osTicket through the terminal. Once installed, there were two different views of the system: the admin view and the public guest website where customers can submit tickets. The tickets that I submitted included the following: A ticket was submitted by Alex Rivera stating that he was locked out of his account following his PTO. I resolved the ticket by resetting his password within Active Directory. Another ticket was submitted by Jordan Manager stating that a new hire needed access to the Sales shared drive. I resolved this ticket by adding Alex Rivera to the Sales-Team group within Active Directory. The third ticket was submitted by Alex Rivera stating that he was having issues logging into his workstation. I resolved this by navigating to his user account in Active Directory under the Sales OU and enabling the "change password at next login" feature for his account.</p>
+<p>All of these tickets were documented and later closed.</p>
+
+<h2>Tools &amp; Skills</h2>
+<ul>
+  <li>osTicket - the ticketing/helpdesk platform used to receive and track requests</li>
+  <li>Podman - deployed osTicket as containers (database + app)</li>
+  <li>MariaDB - the database backing osTicket</li>
+  <li>PowerShell - used for the AD-side fixes (password resets, group membership changes)</li>
+  <li>Active Directory Users and Computers (ADUC) - used to verify each fix before closing the ticket</li>
+  <li>Ticket triage / help desk workflow - departments, help topics, and internal notes used to route and document each request</li>
+</ul>
+
+<h2>Proof</h2>
+<div class="screenshot-grid">
+  <figure>
+    <img src="images/ad-password-reset.png" alt="Password reset confirmed in Active Directory Users and Computers">
+    <figcaption>The AD-side fix: password reset confirmed in ADUC</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ticket-queue-open.png" alt="All three tickets showing as open in the osTicket queue">
+    <figcaption>All three tickets received and open</figcaption>
+  </figure>
+  <figure>
+    <img src="images/ticket-queue-closed.png" alt="All three tickets showing as closed in osTicket with resolution notes">
+    <figcaption>All three resolved and closed with notes attached</figcaption>
+  </figure>
+</div>
+
+<footer class="site-footer">
+  <a href="https://github.com/itsjaden2605" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+</div>
+</body>
+</html>
